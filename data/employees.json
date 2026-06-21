@@ -1,0 +1,47 @@
+[
+  {
+    "employeeId": "HR001",
+    "name": "Sarah Jenkins",
+    "email": "hr@company.com",
+    "department": "People Operations",
+    "designation": "Chief HR Officer",
+    "role": "hr",
+    "password": "ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f"
+  },
+  {
+    "employeeId": "EMP001",
+    "name": "John Doe",
+    "email": "johndoe@company.com",
+    "department": "Engineering",
+    "designation": "Senior Software Engineer",
+    "role": "employee",
+    "password": "ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f"
+  },
+  {
+    "employeeId": "EMP002",
+    "name": "Jane Smith",
+    "email": "janesmith@company.com",
+    "department": "Marketing",
+    "designation": "Marketing Specialist",
+    "role": "employee",
+    "password": "ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f"
+  },
+  {
+    "employeeId": "EMP003",
+    "name": "Bob Miller",
+    "email": "bob@company.com",
+    "department": "Sales",
+    "designation": "Account Executive",
+    "role": "employee",
+    "password": "ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f"
+  },
+  {
+    "employeeId": "EMP004",
+    "name": "Alice Johnson",
+    "email": "alice@company.com",
+    "department": "Engineering",
+    "designation": "QA Engineer",
+    "role": "employee",
+    "password": "ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f"
+  }
+]

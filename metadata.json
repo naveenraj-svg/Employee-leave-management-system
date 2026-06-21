@@ -1,0 +1,6 @@
+{
+  "name": "Employee Leave Management Tool",
+  "description": "A comprehensive HR tool to apply, approve, and track employee leave requests with multi-role access, real-time status updates, and interactive analytics dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
