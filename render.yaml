@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: employee-leave-management
+    env: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: VITE_API_URL
+        value: https://employee-leave-management.onrender.com
+      - key: PORT
+        value: 5000
+    autoDeploy: true
